@@ -13,7 +13,7 @@ jobs:
         -  name : deploy via ssh
            uses : appleboy/ssh-action@v1
            with:
-            host : ${{secrets.SSHS_HOST}}
+            host : ${{secrets.SSH_HOST}}
             username : ubuntu
             key : ${{secrets.SSH_KEY}}
 
